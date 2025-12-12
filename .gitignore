@@ -1,0 +1,31 @@
+# Output files
+output/
+*.pdf
+
+# Temporary files
+fetched_papers.json
+analyzed_papers.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config with API key (users should copy config.example.json to config.json)
+config.json

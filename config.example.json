@@ -1,0 +1,23 @@
+{
+    "anthropic_api_key": "YOUR_ANTHROPIC_API_KEY_HERE",
+    "fields": {
+        "medicine": {
+            "name": "Medicine & Healthcare",
+            "keywords": ["clinical medicine", "epidemiology", "public health", "medical research"]
+        },
+        "biology": {
+            "name": "Biology & Biotechnology",
+            "keywords": ["molecular biology", "genetics", "neuroscience", "cell biology"]
+        },
+        "chemistry": {
+            "name": "Chemistry",
+            "keywords": ["organic chemistry", "biochemistry", "materials chemistry", "analytical chemistry"]
+        },
+        "pharmacy": {
+            "name": "Pharmacy & Pharmacology",
+            "keywords": ["drug discovery", "pharmacology", "pharmacokinetics", "pharmaceutical"]
+        }
+    },
+    "default_paper_count": 10,
+    "output_dir": "./output"
+}
